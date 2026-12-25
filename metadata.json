@@ -1,0 +1,6 @@
+{
+  "name": "LIGHT SIGN",
+  "description": "Offline Android APK signing manager, signature verifier, certificate vault, and update compatibility checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

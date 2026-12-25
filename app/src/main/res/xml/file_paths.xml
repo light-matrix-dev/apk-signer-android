@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- App internal files directory -->
+    <files-path
+        name="internal_files"
+        path="." />
+    <!-- App internal cache directory (including verified signed APK copies) -->
+    <cache-path
+        name="internal_cache"
+        path="." />
+    <!-- App-specific external files directory -->
+    <external-files-path
+        name="external_files"
+        path="." />
+    <!-- App-specific external cache directory -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+    <!-- Public Download directory & external storage root -->
+    <external-path
+        name="downloads"
+        path="Download/" />
+    <external-path
+        name="external_storage_root"
+        path="." />
+</paths>

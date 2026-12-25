@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">LIGHT SIGN</string>
+    <string name="brand_header_title">LIGHT SIGN · 轻签</string>
+    <string name="brand_header_subtitle">离线 APK 签名与密钥库</string>
+    <string name="badge_offline_zero_network">100% 离线 · 零联网</string>
+    <string name="badge_identity_count">%d 个身份</string>
+    <string name="section_core_tools">核心安全工具</string>
+    <string name="tile_sign_apk_title">签名 APK</string>
+    <string name="tile_sign_apk_subtitle">v1 / v2 / v3 本地签名</string>
+    <string name="tile_verify_apk_title">验证 APK</string>
+    <string name="tile_verify_apk_subtitle">检查与校验证书</string>
+    <string name="tile_identities_title">签名身份</string>
+    <string name="tile_identities_subtitle">本地已存 %d 个</string>
+    <string name="tile_update_check_title">更新检测</string>
+    <string name="tile_update_check_subtitle">对比两个 APK 版本</string>
+    <string name="section_recent_operations">最近操作</string>
+    <string name="action_view_all">查看全部</string>
+    <string name="empty_recent_title">暂无本地操作记录</string>
+    <string name="empty_recent_subtitle">创建签名身份或导入 APK 以开始。</string>
+
+    <string name="nav_home">首页</string>
+    <string name="nav_sign">签名</string>
+    <string name="nav_verify">验签</string>
+    <string name="nav_identities">身份</string>
+
+    <string name="title_sign_apk">签名 APK</string>
+    <string name="title_verify_apk">验证 APK</string>
+    <string name="title_identities">签名身份</string>
+    <string name="title_create_identity">创建签名身份</string>
+    <string name="title_compatibility">更新兼容性检测</string>
+    <string name="title_history">操作记录</string>
+
+    <string name="cd_navigate_back">返回</string>
+    <string name="cd_compatibility_checker">更新兼容性检测</string>
+    <string name="cd_operation_history">操作记录</string>
+    <string name="cd_copy_sha256">复制 SHA-256 指纹</string>
+    <string name="cd_copy_sha1">复制 SHA-1 指纹</string>
+    <string name="toast_copied">%s 已复制</string>
+
+    <string name="theme_dialog_title">外观主题</string>
+    <string name="theme_follow_system">跟随系统</string>
+    <string name="theme_follow_system_desc">随设备系统深浅色设置自动切换</string>
+    <string name="theme_light">浅色模式</string>
+    <string name="theme_light_desc">柔粉浅色界面（日间高对比度）</string>
+    <string name="theme_dark">暗色模式</string>
+    <string name="theme_dark_desc">丝绒梅紫暗色界面（夜间护眼）</string>
+    <string name="cd_theme_switcher">切换外观主题</string>
+    <string name="action_close">关闭</string>
+    <string name="title_multiformat">多格式与拆分包签名</string>
+    <string name="tile_multiformat_title">多格式与拆分包签名</string>
+    <string name="tile_multiformat_subtitle">APKS · XAPK · .sig · PDF · A/B 双通道输出</string>
+    <string name="title_settings">设置</string>
+    <string name="cd_settings">设置</string>
+</resources>
